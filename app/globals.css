@@ -48,18 +48,6 @@ body::before {
   mix-blend-mode: soft-light;
 }
 
-a,
-button {
-  cursor: none;
-}
-
-@media (pointer: coarse) {
-  a,
-  button {
-    cursor: pointer;
-  }
-}
-
 ::selection {
   background: rgba(92, 182, 255, 0.32);
   color: white;

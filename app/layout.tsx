@@ -3,7 +3,6 @@ import { Bebas_Neue, Space_Grotesk } from "next/font/google";
 
 import "@/app/globals.css";
 import { SmoothScrollProvider } from "@/components/providers/smooth-scroll-provider";
-import { CustomCursor } from "@/components/ui/custom-cursor";
 
 const displayFont = Bebas_Neue({
   subsets: ["latin"],
@@ -31,7 +30,6 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={`${displayFont.variable} ${bodyFont.variable} antialiased`}>
         <SmoothScrollProvider>
-          <CustomCursor />
           {children}
         </SmoothScrollProvider>
       </body>
