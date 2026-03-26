@@ -154,7 +154,7 @@ export function JawaiMetalsExperience() {
         });
       });
 
-      mm.add("(min-width: 768px)", () => {
+      mm.add("(min-width: 1024px)", () => {
         const brandTimeline = gsap.timeline({
           scrollTrigger: {
             trigger: brandSectionRef.current,
@@ -216,7 +216,7 @@ export function JawaiMetalsExperience() {
         }
       });
 
-      mm.add("(max-width: 767px)", () => {
+      mm.add("(max-width: 1023px)", () => {
         gsap.from(".js-product-card", {
           y: 60,
           opacity: 0,
@@ -413,11 +413,11 @@ export function JawaiMetalsExperience() {
       <section
         id="products"
         ref={productsSectionRef}
-        className="relative py-20 md:h-[320vh] md:py-0"
+        className="relative py-20 lg:h-[320vh] lg:py-0"
       >
         <div
           ref={productsPinRef}
-          className="relative flex min-h-screen flex-col justify-center overflow-hidden px-4 sm:px-6 md:px-10 lg:px-14"
+          className="relative flex min-h-screen flex-col justify-center overflow-visible px-4 sm:px-6 md:px-10 lg:overflow-hidden lg:px-14"
         >
           <div className="mb-10 flex flex-col gap-6 md:mb-14 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
@@ -439,12 +439,12 @@ export function JawaiMetalsExperience() {
           <div className="overflow-visible md:overflow-hidden">
             <div
               ref={productsTrackRef}
-              className="flex flex-col gap-6 md:w-max md:flex-row md:gap-8 md:pb-4"
+              className="flex flex-col items-center gap-6 lg:w-max lg:flex-row lg:items-stretch lg:gap-8 lg:pb-4 lg:pr-[20vw]"
             >
               {products.map((product) => (
                 <motion.article
                   key={product.id}
-                  className="js-product-card group glass-surface steel-border relative overflow-hidden rounded-[2rem] p-5 md:min-w-[34rem] md:max-w-[34rem] lg:min-w-[39rem] lg:max-w-[39rem] xl:min-w-[44rem] xl:max-w-[44rem]"
+                  className="js-product-card group glass-surface steel-border relative w-full max-w-[44rem] overflow-hidden rounded-[2rem] p-5 sm:max-w-[42rem] lg:w-[min(68vw,38rem)] lg:max-w-none lg:flex-none xl:w-[44rem]"
                   transition={{ type: "spring", stiffness: 220, damping: 20 }}
                   whileHover={reducedMotion ? undefined : { y: -10, scale: 1.012 }}
                 >
@@ -456,6 +456,7 @@ export function JawaiMetalsExperience() {
                       className="aspect-[4/5] h-auto w-full object-cover transition duration-700 group-hover:scale-[1.04]"
                       height={1800}
                       priority={product.index === "01"}
+                      sizes="(max-width: 639px) 100vw, (max-width: 1023px) min(100vw, 42rem), (max-width: 1279px) 68vw, 44rem"
                       src={product.image}
                       width={1400}
                     />

@@ -31,7 +31,8 @@ export const products = [
     name: "Roofing Sheets",
     description:
       "Weather-ready profiles engineered for confident coverage, fast install cycles, and a sharper finish on every project.",
-    image: "/products/roofing-sheet.svg",
+    image:
+      "https://images.unsplash.com/photo-1767685183993-4c0e8117b2c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1400&ixlib=rb-4.1.0",
     specs: ["Long-span profiles", "Clean folded edges", "Jobsite-ready finish"]
   },
   {
@@ -40,7 +41,8 @@ export const products = [
     name: "Galvanized Sheets",
     description:
       "Zinc-protected sheet stock built for resilience, consistency, and a premium industrial surface that lasts under pressure.",
-    image: "/products/galvanized-sheet.svg",
+    image:
+      "https://images.unsplash.com/photo-1682088515100-0106626fdf80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1400&ixlib=rb-4.1.0",
     specs: ["Corrosion resistance", "Consistent gauge", "Smooth metallic tone"]
   },
   {
@@ -49,7 +51,8 @@ export const products = [
     name: "Pipes & Channels",
     description:
       "Structural supply with clean geometry, precise fabrication feel, and dependable stock movement for modern builds.",
-    image: "/products/pipes-channels.svg",
+    image:
+      "https://images.unsplash.com/photo-1720036236632-fdb6211cf317?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1400&ixlib=rb-4.1.0",
     specs: ["Hollow sections", "Channel profiles", "Reliable availability"]
   },
   {
@@ -58,7 +61,8 @@ export const products = [
     name: "Industrial Materials",
     description:
       "A curated metal supply mix for fabrication, infrastructure, and trade teams who expect speed without compromising quality.",
-    image: "/products/industrial-materials.svg",
+    image:
+      "https://images.unsplash.com/photo-1568312230900-d619270579c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1400&ixlib=rb-4.1.0",
     specs: ["Trade-ready inventory", "Project support", "Multi-category sourcing"]
   }
 ] as const;
@@ -123,37 +127,43 @@ export const galleryItems = [
     id: "gallery-01",
     title: "Refined Metal Surface",
     caption: "Industrial sheen under controlled light.",
-    image: "/gallery/refined-surface.svg"
+    image:
+      "https://images.unsplash.com/photo-1682088515100-0106626fdf80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200&ixlib=rb-4.1.0"
   },
   {
     id: "gallery-02",
     title: "Corrugated Rhythm",
     caption: "Roofing profiles treated like sculpture.",
-    image: "/gallery/corrugated-rhythm.svg"
+    image:
+      "https://images.unsplash.com/photo-1767685183993-4c0e8117b2c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200&ixlib=rb-4.1.0"
   },
   {
     id: "gallery-03",
     title: "Structural Flow",
     caption: "Pipes, channels, and geometry in motion.",
-    image: "/gallery/structural-flow.svg"
+    image:
+      "https://images.unsplash.com/photo-1720036236632-fdb6211cf317?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200&ixlib=rb-4.1.0"
   },
   {
     id: "gallery-04",
     title: "Industrial Glow",
     caption: "Heat, sparks, and premium contrast.",
-    image: "/gallery/industrial-glow.svg"
+    image:
+      "https://images.unsplash.com/photo-1568312230900-d619270579c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200&ixlib=rb-4.1.0"
   },
   {
     id: "gallery-05",
     title: "Steel Grid",
     caption: "Order, alignment, and build precision.",
-    image: "/gallery/steel-grid.svg"
+    image:
+      "https://images.unsplash.com/photo-1720036236632-fdb6211cf317?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200&ixlib=rb-4.1.0&sat=-100"
   },
   {
     id: "gallery-06",
     title: "Machined Reflection",
     caption: "Surface detail with cinematic depth.",
-    image: "/gallery/machined-reflection.svg"
+    image:
+      "https://images.unsplash.com/photo-1682088515100-0106626fdf80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200&ixlib=rb-4.1.0&sat=-30"
   }
 ] as const;
 
