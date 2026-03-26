@@ -1,0 +1,37 @@
+<svg width="1200" height="1600" viewBox="0 0 1200 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1600" fill="#060606"/>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <circle cx="380" cy="720" r="170" fill="url(#pipe)" stroke="rgba(255,255,255,0.16)"/>
+  <circle cx="380" cy="720" r="96" fill="#070707" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="820" cy="500" r="130" fill="url(#pipe2)" stroke="rgba(255,255,255,0.14)"/>
+  <circle cx="820" cy="500" r="68" fill="#070707" stroke="rgba(255,255,255,0.12)"/>
+  <path d="M620 980H970V1120H760V1320H620V980Z" fill="url(#channel)" stroke="rgba(255,255,255,0.16)"/>
+  <path d="M160 1080H470V1200H280V1360H160V1080Z" fill="url(#channel2)" stroke="rgba(255,255,255,0.12)"/>
+  <defs>
+    <linearGradient id="bg" x1="120" y1="120" x2="1070" y2="1520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111111"/>
+      <stop offset="0.45" stop-color="#050505"/>
+      <stop offset="1" stop-color="#0E1620"/>
+    </linearGradient>
+    <linearGradient id="pipe" x1="240" y1="560" x2="520" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F7FB" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#8A96A5" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="pipe2" x1="700" y1="380" x2="940" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="0.45" stop-color="#8A96A5" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="channel" x1="620" y1="980" x2="970" y2="1320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDE5EE" stop-opacity="0.32"/>
+      <stop offset="0.44" stop-color="#8792A1" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="channel2" x1="160" y1="1080" x2="470" y2="1360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6EDF6" stop-opacity="0.3"/>
+      <stop offset="0.44" stop-color="#8792A1" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+</svg>

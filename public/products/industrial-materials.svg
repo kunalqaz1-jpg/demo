@@ -1,0 +1,39 @@
+<svg width="1400" height="1800" viewBox="0 0 1400 1800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="1800" fill="#060606"/>
+  <rect width="1400" height="1800" fill="url(#bg)"/>
+  <circle cx="300" cy="320" r="220" fill="url(#glow)"/>
+  <g opacity="0.9">
+    <path d="M280 1180L600 860L950 1210L630 1530L280 1180Z" fill="url(#beam)" stroke="rgba(255,255,255,0.18)"/>
+    <path d="M590 720L940 410L1170 630L820 940L590 720Z" fill="url(#beam2)" stroke="rgba(255,255,255,0.12)"/>
+    <path d="M280 1180L590 720" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+    <path d="M600 860L940 410" stroke="#5CB6FF" stroke-opacity="0.18" stroke-width="2"/>
+  </g>
+  <g opacity="0.48">
+    <path d="M380 1250L700 930" stroke="#DDE5EE" stroke-width="2"/>
+    <path d="M470 1340L790 1020" stroke="#111111" stroke-width="10"/>
+    <path d="M700 930L1040 1270" stroke="#DDE5EE" stroke-width="2"/>
+    <path d="M810 820L1090 570" stroke="#DDE5EE" stroke-width="2"/>
+    <path d="M670 780L950 530" stroke="#5CB6FF" stroke-opacity="0.38" stroke-width="2"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="180" y1="140" x2="1210" y2="1680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101010"/>
+      <stop offset="0.42" stop-color="#050505"/>
+      <stop offset="1" stop-color="#0D1520"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="280" y1="860" x2="950" y2="1530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F7FB" stop-opacity="0.34"/>
+      <stop offset="0.42" stop-color="#8C97A6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="beam2" x1="590" y1="410" x2="1170" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.36"/>
+      <stop offset="0.42" stop-color="#94A0AE" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 320) rotate(90) scale(220)">
+      <stop stop-color="#5CB6FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#5CB6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

@@ -1,0 +1,32 @@
+<svg width="1200" height="1600" viewBox="0 0 1200 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1600" fill="#060606"/>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <g opacity="0.18">
+    <path d="M160 260H1040" stroke="#F5F7FB"/>
+    <path d="M160 460H1040" stroke="#F5F7FB"/>
+    <path d="M160 660H1040" stroke="#F5F7FB"/>
+    <path d="M160 860H1040" stroke="#F5F7FB"/>
+    <path d="M160 1060H1040" stroke="#F5F7FB"/>
+    <path d="M160 1260H1040" stroke="#F5F7FB"/>
+    <path d="M260 160V1440" stroke="#F5F7FB"/>
+    <path d="M460 160V1440" stroke="#F5F7FB"/>
+    <path d="M660 160V1440" stroke="#F5F7FB"/>
+    <path d="M860 160V1440" stroke="#F5F7FB"/>
+  </g>
+  <g opacity="0.28">
+    <path d="M120 1220L1020 320" stroke="#5CB6FF" stroke-width="2"/>
+    <path d="M260 1380L1100 540" stroke="#F5F7FB" stroke-width="1.5"/>
+  </g>
+  <circle cx="920" cy="300" r="180" fill="url(#glow)"/>
+  <defs>
+    <linearGradient id="bg" x1="140" y1="120" x2="1080" y2="1500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111111"/>
+      <stop offset="0.45" stop-color="#050505"/>
+      <stop offset="1" stop-color="#0E1620"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 300) rotate(90) scale(180)">
+      <stop stop-color="#5CB6FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#5CB6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

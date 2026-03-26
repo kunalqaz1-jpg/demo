@@ -1,0 +1,68 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#050505"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.35">
+    <path d="M-120 820L680 60" stroke="url(#beam)" stroke-width="120"/>
+    <path d="M240 980L1120 100" stroke="url(#beam2)" stroke-width="90"/>
+    <path d="M940 940L1480 220" stroke="url(#beam3)" stroke-width="140"/>
+  </g>
+  <g opacity="0.55">
+    <rect x="880" y="170" width="300" height="520" rx="36" fill="url(#steel)" stroke="rgba(255,255,255,0.18)"/>
+    <path d="M940 200L1130 260" stroke="#DDE5EE" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M930 250L1120 310" stroke="#DDE5EE" stroke-opacity="0.2" stroke-width="2"/>
+    <path d="M920 300L1110 360" stroke="#DDE5EE" stroke-opacity="0.28" stroke-width="2"/>
+    <path d="M910 350L1100 410" stroke="#DDE5EE" stroke-opacity="0.2" stroke-width="2"/>
+  </g>
+  <g opacity="0.72">
+    <circle cx="420" cy="390" r="180" fill="url(#glow)"/>
+    <circle cx="1180" cy="170" r="120" fill="url(#glow2)"/>
+  </g>
+  <g opacity="0.82">
+    <path d="M340 510L680 360" stroke="#5CB6FF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M300 560L720 380" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M260 610L760 400" stroke="#5CB6FF" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g opacity="0.8" stroke-linecap="round">
+    <path d="M250 520L220 470" stroke="#F5F7FB" stroke-width="4"/>
+    <path d="M280 560L240 510" stroke="#5CB6FF" stroke-width="3"/>
+    <path d="M330 600L300 545" stroke="#F5F7FB" stroke-opacity="0.65" stroke-width="3"/>
+    <path d="M380 640L350 580" stroke="#5CB6FF" stroke-opacity="0.65" stroke-width="3"/>
+    <path d="M430 670L402 620" stroke="#F5F7FB" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M470 700L445 650" stroke="#5CB6FF" stroke-opacity="0.45" stroke-width="2"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="240" y1="40" x2="1320" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111111"/>
+      <stop offset="0.4" stop-color="#050505"/>
+      <stop offset="1" stop-color="#0C1118"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="100" y1="700" x2="760" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050505" stop-opacity="0"/>
+      <stop offset="0.52" stop-color="#E7EDF7" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#5CB6FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam2" x1="420" y1="860" x2="1220" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050505" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#5CB6FF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam3" x1="1060" y1="880" x2="1450" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050505" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="880" y1="170" x2="1180" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDE5EE" stop-opacity="0.34"/>
+      <stop offset="0.38" stop-color="#8D98A7" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 390) rotate(90) scale(180)">
+      <stop stop-color="#5CB6FF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#5CB6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180 170) rotate(90) scale(120)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
